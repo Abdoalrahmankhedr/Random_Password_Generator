@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Random Password Generator</h2>
+        <div class="input">
+            <input type="text"  readonly placeholder="Generat Password" class="txt">
+            <i  id="icon" class="fa-solid fa-copy"></i>
+        </div>
+        <div class="length-box">
+            <p>Password Length</p>
+            <span id="span">9</span>
+            <input type="range" value="10" min="1" max="40" id="range">
+        </div>
+        <div class="selectors">
+  <div class="option">
+    <input type="checkbox" id="Uppercase">
+    <label for="Uppercase">Includes UpperCase</label>
+  </div>
+
+  <div class="option">
+    <input type="checkbox" id="Lowercase">
+    <label for="Lowercase">Includes LowerCase</label>
+  </div>
+
+  <div class="option">
+    <input type="checkbox" id="Numbers">
+    <label for="Numbers"><pre>Includes Numbers  </pre></label>
+  </div>
+
+  <div class="option">
+    <input type="checkbox" id="Symbols">
+    <label for="Symbols">Includes Symbols</label>
+  </div>
+</div>
+    <button id="btn">Generat Password</button>
+    </div>
+    <div  class="alert">
+        <p>Password coppied!</p>
+    </div>
+    <script src="main.js"></script>
+</body>
+
+</html>
